@@ -1,0 +1,1 @@
+# Node A – gateway code
