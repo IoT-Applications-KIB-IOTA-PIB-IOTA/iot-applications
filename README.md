@@ -6,12 +6,12 @@ It keeps the light at about 500 lux, turns on fresh air when CO₂ is high, and 
 > **The room measures, the server thinks, the dashboard shows, and energy is saved.**
 
 ## 👥 Team
-| Name || Role |
-|------||------|
-| Mera Hani Aljbour || Hardware & model room |
-| Mohammad Dasan || Firmware (Heltec boards, LoRa, sensors) |
-| Sasha Shapsough || Server & logic (Docker, MQTT, Node-RED) |
-| Hussein Abdulraheem || Frontend & documentation |
+| Name |     | Role |
+|------|--------|------|
+| Mera Hani Aljbour | @[username] | Hardware & model room |
+| Mohammad Dasan | @[username] | Firmware (Heltec boards, LoRa, sensors) |
+| Sasha Shapsough | @[username] | Server & logic (Docker, MQTT, Node-RED) |
+| Hussein Abdulraheem | @Hussein-Abdulraheem | Frontend & documentation |
 
 One lead per area. Everyone helps during integration.
 
